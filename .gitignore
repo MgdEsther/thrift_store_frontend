@@ -1,0 +1,20 @@
+# Root .gitignore
+node_modules/
+target/
+*.rar
+*.zip
+.env
+.DS_Store
+build/
+dist/
+.mvn/
+mvnw
+mvnw.cmd
+.settings/
+.classpath
+.project
+bin/
+out/
+*.log
+temp/
+tmp/
